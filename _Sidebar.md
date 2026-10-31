@@ -1,0 +1,1 @@
+![alt](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/Sidebar_Picture.png)
