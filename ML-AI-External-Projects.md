@@ -3,23 +3,23 @@
 </p>    
 
 <p align="center">
-    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/8be526cf96e322c4aba4b054390f45d2855264b1/ExternalProjects_IntroImage.png" width="600" height="600">
+    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ExternalProjects_IntroImage.png" width="600" height="600">
 </p>
 
 <p align="center">
-    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/8a537d844ac3b3523eaa47431896aaa87f668b90/ExternalProjects_IntroImage2.png" width="600" height="600">
+    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ExternalProjects_IntroImage2.png" width="600" height="600">
 </p> 
 
 <p align="center">
-    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/416358a2a778f43f2ef89d274d69e66052953efe/ExternalProjects_IntroImage3.png" width="600" height="600">
+    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ExternalProjects_IntroImage3.png" width="600" height="600">
 </p> 
 
 <p align="center">
-    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/55359fc2b1f036f33d3190fffe5c7a7cf419fbd9/ExternalProjects_IntroImage4.png" width="600" height="600">
+    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ExternalProjects_IntroImage4.png" width="600" height="600">
 </p>
 
 <p align="center">
-    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/9b6e54611ab12e0b084b75a9d7c05f9c688222ba/ExternalProjects_IntroImage5.png" width="600" height="600">
+    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ExternalProjects_IntroImage5.png" width="600" height="600">
 </p>    
 
 # **External Machine Learning & AI-Driven Data Analysis Projects** [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
@@ -78,11 +78,11 @@ Machine learning is becoming a crucial tool in **physics, finance, and scientifi
 ## ML/AI Seasonal Reviews
 
 <p align="center">
-    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/88b2054f8ba678395be6d5e5451cc7a8e93fe3da/SeasonalReviewsImage2.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
-    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ece17ac177b3199206b8ddd4f920184f4678de6c/linux_detective.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
+    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/SeasonalReviewsImage2.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
+    <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/linux_detective.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
 </p> 
 
-### 2025–2026 Season Chronicle - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/18aa962b3fa254ce89a7500694e3f00186060321/ML_AI_Season_2025_2026_Review.md)
+### 2025–2026 Season Chronicle - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ML_AI_Season_2025_2026_Review.md)
 This section contains high‑level, chronological, and cross‑project analyses of the ML/AI engineering work conducted between February 2025 and February 2026. 
 These reviews provide scientific, technological, practical, and stakeholder‑oriented insights into the evolution of the portfolio, culminating in the Digital Twin Ecosystem (Projects 21 & 22). [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
 
