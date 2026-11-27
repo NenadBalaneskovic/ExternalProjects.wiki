@@ -6457,6 +6457,205 @@ Project 40 combines **regularized semantic drift metrics, coarse-grained subspac
 
 ---
 
+### 📌 Project 41: AI-Agent Orchestration GUI v1.0
+🔗 [Project Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/b144564ef0e73649c014744dbf84804a7b12c19f/SemanticQuantumDrift/Project41_AI_Agent_Orchestration_GUI_Report.pdf)
+```plaintext
+41. "AI-Agent Orchestration GUI v1.0 – Semantic Intent Routing, Multi-Sample Self-Consistency Hallucination Shield, PyQt6 Telemetry Dashboard, and SQLite Trajectory Persistence"
+
+```
+
+```
+
+> ## **Executive Summary**
+> 
+> 
+> ### **The API Quota & Single-Sample Reliability Challenge**
+> 
+> 
+> Engineers building desktop AI tools around free-tier LLM and search APIs face a growing operational gap between raw model calls and trustworthy, responsive diagnostics:
+> | **Pain Point** | **Impact** |
+> | --- | --- |
+> | Tight free-tier RPM/TPM quotas and burst traffic | Frequent `429`/`503` rate-limit errors and quota exhaustion during multi-call runs |
+> | Noisy single-call or single-pair consistency checks | Unstable hallucination readings that swing across repeated attempts on the same prompt |
+> | Blocking network and numerical work on the UI thread | Frozen desktop interfaces during multi-sample generation and metric evaluation |
+> | Unclear distinction between zero drift and missing data | Rate-limit failures (`< 2` successful samples) risking misinterpretation if not handled explicitly |
+> | Ad hoc session tracking and manual report copying | Fragmented prompt histories and tedious export of responses and diagnostic metrics |
+> 
+> 
+> These issues undermine:
+> * statistical reliability of post-generation hallucination flags
+> * responsiveness of interactive desktop workflows
+> * quota-aware pacing and retry resilience on free API tiers
+> * reproducible prompt-level trajectory tracking over time
+> * clean, shareable reporting of routing choices and diagnostics
+> 
+> 
+> ### **Solution Overview**
+> 
+> 
+> **Project 41 introduces a PyQt6 desktop orchestration and telemetry application** that routes prompts across free-tier APIs and evaluates response consistency via multi-sample diagnostics:
+> * **Keyword Intent Router (`core/router.py`)** dispatching prompts across Groq, Tavily, Mistral, and Gemini based on task intent
+> * **Official API-Key Transport (`api/web_bridge.py`)** using user-supplied API keys from `.env` with retry-with-backoff on `429`/`5xx`/timeouts
+> * **Multi-Sample Self-Consistency (`api/thread_manager.py`)** drawing `N = 8` independent samples per prompt and aggregating pairwise metrics via median
+> * **Medoid Selection & Drift Metrics (`core/metrics.py`)** surfacing the centroid-closest medoid response alongside `SQD`, `RG-Flow`, and graph entropy drift
+> * **SQLite Trajectory Store (`core/database.py`)** tracking one session per distinct prompt and appending steps on exact resubmissions
+> * **PyQt6 Dashboard & Markdown Export (`gui/`)** providing background `QThread` execution, key management, trajectory plots, and `.md` export
+> 
+> 
+> The system unifies:
+> | **Subsystem** | **Functionality** |
+> | --- | --- |
+> | Intent Router (`core/router.py`) | First-match rule routing across Groq (code), Tavily (search), Mistral (creative), and Gemini (general fallback) |
+> | Network Bridge (`api/web_bridge.py`) | Authenticated REST requests for Groq, Mistral, Gemini, and Tavily plus Gemini sentence-ensemble embeddings |
+> | Self-Consistency Orchestrator (`api/thread_manager.py`) | Draws `N = 8` samples with pacing delay, scores all pairwise combinations, aggregates medians, and picks the medoid |
+> | Mathematical Metrics Engine (`core/metrics.py`) | `QuantumRGDriftAnalyzer` and `HeterogeneousDiagnosticEngine` computing `SQD`, `RG-Flow`, graph entropy, and `H-Score` |
+> | Persistence Engine (`core/database.py`) | `SessionPersistenceManager` managing `sessions` and `metrics_log` in SQLite with bulk and full history deletion |
+> | Main Dashboard (`gui/main_window.py`) | PyQt6 UI with prompt editor, background `AgentExecutionWorker`, medoid viewer, shield gauge, and telemetry grid |
+> | Key Sync Center (`gui/auth_window.py`) | Modal dialogs (`ApiKeyEntryDialog`, `AccountStatusCenterDialog`) reading/writing provider keys in local `.env` |
+> | History & Plot Views (`gui/history_window.py`, `gui/plot_window.py`, `gui/widgets.py`) | Session table with search/restore/delete, metric & phase-space plots with PNG export, and QSS dark styling |
+> 
+> 
+> ### **Business Impact**
+> 
+> 
+> Project 41 enables teams and individual builders to:
+> * **reduce single-call variance** by aggregating pairwise self-consistency metrics via the median across `N = 8` independent generations
+> * **stay within free-tier API quotas** using official API keys, inter-sample pacing delays, and bounded retry backoff
+> * **keep desktop UIs responsive** by offloading multi-sample sampling, embeddings, and pairwise math to `QThread` workers
+> * **track prompt evolution over time** by continuing trajectories when the exact same prompt is resubmitted
+> * **export structured audit snapshots** as GitHub-flavored Markdown (`.md`) and PNG metric/phase-space charts
+> * **enforce credential hygiene** through local `.env` storage and an in-app API-Key Sync Center with zero browser automation
+> 
+> 
+> ### **Consulting Relevance**
+> 
+> 
+> Project 41 operationalizes:
+> * multi-provider routing and quota-aware orchestration for free/tiered APIs
+> * self-consistency hallucination scoring via pairwise embedding and graph-entropy metrics
+> * asynchronous PyQt6 desktop architecture with MVC separation (`core/`, `api/`, `gui/`)
+> * local SQLite telemetry persistence and trajectory visualization
+> * honest architectural gap analysis and threshold calibration planning
+> * compliant API-key authentication without unauthorized web-session scraping
+> 
+> 
+> Applicable to:
+> * AI reliability and self-consistency evaluation tooling
+> * desktop telemetry and diagnostic consoles in Python/PyQt6
+> * multi-model routing prototypes across LLM and search APIs
+> * local experiment logging and trajectory inspection workflows
+> * pragmatic engineering governance and limitation transparency
+> * markdown reporting of model outputs and diagnostic scores
+> 
+> 
+> ### **Compliance / ESG / Risk Management**
+> 
+> 
+> Project 41 supports:
+> * **terms-of-service & credential compliance** by using official, user-generated API keys stored locally in `.env` rather than browser cookies or automated web logins
+> * **explicit error transparency** by logging sample failures and distinguishing insufficient-sample placeholders (`< 2` samples) from scored evaluations
+> * **reproducible local records** via structured SQLite `sessions` and `metrics_log` tables and user-triggered `.md` / `.png` exports
+> * **numerical safeguards** through diagonal variance regularization (`epsilon`), dynamic PCA rank bounds, and PageRank fallback handling
+> * **clear epistemic boundaries** by documenting what self-consistency detects (confabulation/instability) versus what it cannot catch (consistently wrong answers)
+> * **deliberate scope discipline** by omitting unvalidated automated failover loops until a clear policy is designed
+> 
+> 
+> The system ensures that multi-provider routing and consistency diagnostics remain **transparent, responsive, credential-safe, and grounded in measured behavior**, aligning with responsible engineering practice.
+
+#### 📝 **Description**
+
+Project 41 simulates the role of an **AI Systems / Desktop Application Engineer** building a **PyQt6 AI-Agent Orchestration GUI and Self-Consistency Hallucination Shield** that routes prompts across Groq, Tavily, Mistral, and Gemini using official API keys and evaluates response consistency across multiple independent samples.
+
+The system integrates:
+
+- **Entry Point & Environment Layer (`run.py`, `.env`, `requirements.txt`)** for `.env` initialization, logging setup, and PyQt6 application launch
+- **Semantic Intent Router (`core/router.py`)** for rule-based routing across Groq, Tavily, Mistral, and Gemini
+- **Mathematical Metrics Engine (`core/metrics.py`)** for regularized diagonal KL divergence (`SQD`), PCA coarse-graining (`RG-Flow`), 3-gram PageRank graph entropy, and `H-Score`
+- **SQLite Persistence Layer (`core/database.py`)** for per-prompt sessions, step trajectories, session restoration, and bulk/full deletion
+- **REST Transport & Embedding Layer (`api/web_bridge.py`)** for official API calls with retry/backoff and Gemini sentence-ensemble embeddings
+- **Self-Consistency Orchestrator (`api/thread_manager.py`)** for `N = 8` independent samples, pairwise evaluation, median aggregation, and medoid selection
+- **PyQt6 GUI & Exporters (`gui/`)** for non-blocking `QThread` execution, API-key management, history/plots, and `.md`/`.png` exports
+
+#### ✔ **Core Components**
+
+##### **Module A — Environment & Runtime Initialization (`run.py`, `requirements.txt`)**
+
+- Lean dependency manifest covering `PyQt6`, `requests`, `python-dotenv`, `numpy`, `networkx`, `scikit-learn`, and `matplotlib`
+- Automatic creation of a clean `.env` key template on first run and `load_dotenv` environment linking
+- `QApplication` startup with `Fusion` style and `MainDashboardWindow` initialization
+
+##### **Module B — Metrics & Intent Routing Core (`core/metrics.py`, `core/router.py`)**
+
+- `QuantumRGDriftAnalyzer` computing regularized diagonal KL divergence, dynamic PCA (`k = min(10, n_samples)`) `RG-Flow`, and sliding-window (`w = 3`) PageRank graph entropy
+- `HeterogeneousDiagnosticEngine` computing cosine `mean_drift_x`, `trace_covariance_y`, `is_definitive_hallucination`, and `tanh`-bounded `h_score`
+- `IntentPreRoutingEngine` selecting Groq for code keywords, Tavily for search/current keywords, Mistral for creative/writing keywords, and Gemini as fallback
+
+##### **Module C — SQLite Persistence & Self-Consistency Controller (`core/database.py`, `api/web_bridge.py`, `api/thread_manager.py`)**
+
+- `SessionPersistenceManager` creating one session per distinct prompt and appending steps when the exact same prompt is resubmitted
+- `BoundedWebSessionBridge` handling official API requests with retry on `429`, `500–504`, and timeouts, plus Gemini sentence embeddings (`up to 8` sentences)
+- `ThreadContextOrchestrator` drawing `N = 8` samples (paced by `0.6s`), evaluating all 28 pairs, taking pairwise medians, and selecting the centroid-closest medoid
+
+##### **Module D — PyQt6 Dashboard, Key Center & Telemetry Views (`gui/`)**
+
+- `MainDashboardWindow` and `AgentExecutionWorker` (`QThread`) driving prompt dispatch, live sample progress updates, medoid display, and gauge/grid updates
+- `AccountStatusCenterDialog` and `ApiKeyEntryDialog` writing password-masked keys directly to local `.env` with status indicators
+- `ChatHistoryDialog`, plot view, and Markdown exporter supporting session search/restore, bulk/all deletion, `.png` chart export, and `.md` report export
+
+#### ✔ **Technologies Used**
+
+| Domain | Technologies |
+| --- | --- |
+| Desktop UI Framework | PyQt6 (`QMainWindow`, `QDialog`, `QThread`, signals/slots, QSS styling) |
+| Provider & Embedding APIs | Official REST APIs for Groq, Mistral AI, Google Gemini (chat & embeddings), and Tavily |
+| HTTP & Configuration | `requests`, `python-dotenv` (`.env` local credential storage) |
+| Numerical & Graph Stack | NumPy, scikit-learn (`PCA`), NetworkX (`DiGraph`, `pagerank`), `statistics` |
+| Persistence & Reporting | Python `sqlite3`, GitHub-Flavored Markdown (`.md`) export, Matplotlib PNG plots |
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Self-Consistency & Routing Flow
+
+User Prompt → `IntentPreRoutingEngine` (Groq / Tavily / Mistral / Gemini) → `ThreadContextOrchestrator` (`N=8` samples via `BoundedWebSessionBridge`) → Pairwise `HeterogeneousDiagnosticEngine` (Median Metrics + Medoid) → SQLite `metrics_log` & PyQt6 Dashboard
+
+##### ✔ Pairwise Metric & Medoid Pipeline
+
+`N` Sample Texts → Gemini Sentence Embeddings (`up to 8` per sample) + 3-Gram Co-Occurrence Graphs → All Pairwise Evaluations (`SQD`, `RG-Flow`, `Topo-Drift`, `H-Score`) → Median Aggregation + Centroid-Closest Medoid Selection
+
+##### ✔ Persistence & Trajectory Pipeline
+
+Prompt Submission → Exact Prompt Lookup in SQLite → Reuse Existing Session (Append Next `step`) or Create New Session (`step = 1`) → Restore Session or Plot Multi-Step Trajectory
+
+##### ✔ Asynchronous UI & Export Pipeline
+
+`Route & Execute` → `AgentExecutionWorker` (`QThread`) with `progress_update` Signals → Main Thread Gauge, Telemetry Grid & `QTextBrowser` → `.md` Report or `.png` Plot Export
+
+#### 📊 **Observations from Real‑World Use**
+
+- `N = 8` independent samples yield 28 pairs aggregated by median instead of a single pair (`H` swung `0.06–0.92`), reducing outlier noise at the cost of `8` generation and `8` embedding calls per submission
+- pacing (`0.6s`) and retry/backoff (`429`/`5xx`/timeout) mitigate free-tier bursts, while `< 2` valid samples returns an all-zero placeholder that must not be read as verified safety
+- a valid code-logic prompt on Groq produced a median `H-Score` of `0.39` (`STOCHASTIC BLUR`), reflecting natural phrasing differences across independent solutions rather than an error
+- one session per distinct prompt with step appending on exact resubmission enables multi-step trajectory and phase-space plots across repeated runs
+- explicit scope boundaries separate self-consistency (detecting confabulation/instability) from factuality checking, and omit unvalidated automated failover loops
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ multi-provider routing across Groq, Tavily, Mistral, and Gemini via official API keys
+
+✔ multi-sample self-consistency evaluation with median aggregation and medoid selection
+
+✔ non-blocking PyQt6 desktop UI with `QThread` workers and live progress updates
+
+✔ local SQLite trajectory storage with session restore, bulk deletion, and `.md`/`.png` exports
+
+✔ clear distinction between measured drift, missing-sample placeholders, and future calibration work
+
+✔ transparent documentation of real free-tier constraints and architectural trade-offs
+
+Project 41 combines **keyword intent routing, official API-key transport, multi-sample self-consistency diagnostics, SQLite trajectory tracking, and a PyQt6 dashboard** into a practical desktop tool for evaluating response consistency and exporting structured telemetry.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/External-ML-AI-Projects#table-of-contents)
+
+---
+
 ## **Closing Thoughts**
 These projects illustrate a **diverse set of AI-driven analytical techniques**, spanning **finance, security, NLP, forecasting, image processing, and real estate analytics**. By leveraging **advanced ML and deep learning methods**, these studies offer insights into **pattern recognition, predictive modeling, optimization, and automated ML pipelines**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
