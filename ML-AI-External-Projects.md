@@ -6461,9 +6461,6 @@ Project 40 combines **regularized semantic drift metrics, coarse-grained subspac
 🔗 [Project Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/b144564ef0e73649c014744dbf84804a7b12c19f/SemanticQuantumDrift/Project41_AI_Agent_Orchestration_GUI_Report.pdf)
 ```plaintext
 41. "AI-Agent Orchestration GUI v1.0 – Semantic Intent Routing, Multi-Sample Self-Consistency Hallucination Shield, PyQt6 Telemetry Dashboard, and SQLite Trajectory Persistence"
-
-```
-
 ```
 
 > ## **Executive Summary**
