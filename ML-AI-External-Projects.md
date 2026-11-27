@@ -100,6 +100,7 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 38. [Project 37: Container‑Orchestration GUI v1.0 (BLUEPRINT)](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#-project37-gui--streamlit-app-for-apidriven-deployment-of-containerized-services-v10-blueprint--deterministic-imagebuild-automation-registrytag-governance-yaml-generation-cluster-deployment-service-lifecycle-control--customerfacing-operational-portal)  
 39. [Project 38: PQC Signature Lab & Crypto‑Agility v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#-project-38-pqc-signature-lab--cryptoagility-v10--benchmarking-algorithmagnostic-signing-abstraction-fastapi-liveservice-demonstration--mathematical-foundations-of-postquantum-digital-signatures)  
 40. [Project 39: Universal CI/CD GitHub Pipeline v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#-project-39-universal-cicd-github-pipeline-v10)
+41. [Project 40: Physical Hallucination Sandbox](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-40-physical-hallucination-sandbox--gui-backend-blueprint-v10)
 
 ---
 
