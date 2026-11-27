@@ -101,6 +101,7 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 39. [Project 38: PQC Signature Lab & Crypto‑Agility v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#-project-38-pqc-signature-lab--cryptoagility-v10--benchmarking-algorithmagnostic-signing-abstraction-fastapi-liveservice-demonstration--mathematical-foundations-of-postquantum-digital-signatures)  
 40. [Project 39: Universal CI/CD GitHub Pipeline v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#-project-39-universal-cicd-github-pipeline-v10)
 41. [Project 40: Physical Hallucination Sandbox](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-40-physical-hallucination-sandbox--gui-backend-blueprint-v10)
+42. [Project 41: AI-Agent Orchestration GUI v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-41-ai-agent-orchestration-gui-v10)
 
 ---
 
