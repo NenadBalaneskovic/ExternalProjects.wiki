@@ -22,7 +22,42 @@
     <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ExternalProjects_IntroImage5.png" width="600" height="600">
 </p>    
 
-# **External Machine Learning & AI-Driven Data Analysis Projects** [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)
+# **External Machine Learning & AI-Driven Data Analysis Projects** [![Static Badge](https://img.shields.io/badge/Machine%20Learning-Projects-green?style=flat&logo=scikit-learn)](https://github.com/NenadBalaneskovic/ExternalProjects)  
+
+This section lists some of the external projects involving various algorithmic Machine Learning and AI driven methods within the realm of data analysis in technical, financial and physical domains which I had the opportunity to implement during my career. Most of them have been pursued 
+with the intention of experimenting with numerous modern methods of mathematical physics, information and complexity theory in the 
+context of their interaction with capabilities of advanced statistical inference used in the scope of contemporary data analysis.  
+
+Machine learning, while not exclusive to physics, has become an invaluable tool in the field. It involves the use of algorithms and 
+statistical models that allow computers to learn patterns from data and make predictions or decisions without explicit programming. 
+In physics, machine learning is applied to analyze complex systems, identify patterns in experimental data, and simulate phenomena that 
+would be computationally expensive using traditional methods. It is accelerating advancements in areas such as quantum mechanics, 
+cosmology, and material science, helping researchers uncover insights that were previously unattainable.
+
+Machine learning is a transformative computational technique that enables systems to learn patterns and make decisions based on data, 
+without being explicitly programmed for every task. It relies on algorithms and statistical models, such as neural networks, decision trees, 
+and support vector machines, to analyze vast and complex datasets. In physics, where phenomena often involve intricate systems and massive 
+amounts of data, machine learning has proven to be a powerful tool for accelerating research and discovery.
+
+In experimental physics, machine learning is employed to process and analyze data from sophisticated instruments, such as particle detectors, 
+telescopes, and quantum devices. It helps physicists detect patterns, anomalies, or rare events that might otherwise go unnoticed, such as 
+identifying gravitational waves or isolating quantum states. In computational physics, machine learning is used to optimize simulations, solve 
+partial differential equations, and reduce the computational cost of modeling complex systems, like fluid dynamics or astrophysical phenomena.
+
+Furthermore, machine learning has paved the way for new approaches to understanding fundamental physical laws. By training models on data from 
+experiments and simulations, physicists can uncover hidden relationships and generate predictions about systems that are difficult to study directly. 
+For example, machine learning has been used to predict material properties, simulate high-energy physics events, and even design new experiments.
+
+Another significant application of machine learning in physics is in quantum mechanics and quantum computing. Machine learning aids in analyzing 
+and optimizing quantum algorithms, as well as interpreting the outcomes of quantum experiments. These methods are crucial for advancing quantum 
+technologies and harnessing their potential.
+
+In summary, machine learning is revolutionizing physics by enabling researchers to handle the complexity and scale of modern scientific challenges. 
+Its applications span experimental, theoretical, and computational domains, making it a cornerstone in shaping the future of physics research and 
+technology development.
+
+The contents of the project list displayed below will grow continuously as new accomplished ML-driven data analytical studies and
+their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/NenadBalaneskovic/wiki/External-ML-AI-Projects#table-of-contents) 
 
 ## **Table of Contents**
 1. [Introduction](#introduction)
