@@ -84,7 +84,7 @@ Machine learning is becoming a crucial tool in **physics, finance, and scientifi
 
 ### 2025–2026 Season Chronicle - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ML_AI_Season_2025_2026_Review.md)
 This section contains high‑level, chronological, and cross‑project analyses of the ML/AI engineering work conducted between February 2025 and February 2026. 
-These reviews provide scientific, technological, practical, and stakeholder‑oriented insights into the evolution of the portfolio, culminating in the Digital Twin Ecosystem (Projects 21 & 22). [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+These reviews provide scientific, technological, practical, and stakeholder‑oriented insights into the evolution of the portfolio, culminating in the Digital Twin Ecosystem (Projects 21 & 22). [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -206,7 +206,7 @@ To make consulting relevance tangible, each project is anchored in **real‑worl
 
 ### 4. Portfolio Positioning  
 
-Explicit benchmarks and case studies render this portfolio **client‑ready**. The portfolio also demonstrates how AI/ML projects can be deployed responsibly, with measurable ROI and compliance alignment. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Explicit benchmarks and case studies render this portfolio **client‑ready**. The portfolio also demonstrates how AI/ML projects can be deployed responsibly, with measurable ROI and compliance alignment. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -237,7 +237,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective:** Optimize marketing strategies using ML-based predictive models.  
 ✔ **Technologies:** `Logistic Regression`, `Decision Trees`, `Random Forest`, `XGBoost`, `Ensemble Learning`.  
 ✔ **Data Processing:** Feature Engineering, SMOTE for class balancing, Data Normalization.  
-✔ **Evaluation Metrics:** Accuracy, Precision, Recall, F1-score, Hyperparameter tuning. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+✔ **Evaluation Metrics:** Accuracy, Precision, Recall, F1-score, Hyperparameter tuning. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -265,7 +265,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective:** Predict border crossing traffic between the USA and Canada using SARIMAX models for security strategy optimization.  
 ✔ **Technologies:** `SARIMAX`, `FFT` for periodicity detection, `hyperparameter tuning` via grid search.  
 ✔ **Data Handling:** DuckDB for query optimization, train/test splits.  
-✔ **Evaluation Metrics:** RMSE, MAPE, forecasting accuracy. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+✔ **Evaluation Metrics:** RMSE, MAPE, forecasting accuracy. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -293,7 +293,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective:** Forecast stock price movements with SARIMAX and Akima interpolation for smoothing.  
 ✔ **Technologies:** `SARIMAX` forecasting, `Akima` interpolation, `volatility` estimation.  
 ✔ **Feature Engineering:** Critical Point Analysis, derivative-based trend detection.  
-✔ **Evaluation Metrics:** RMSE, MAE, $$R^2$$, execution speed optimization. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+✔ **Evaluation Metrics:** RMSE, MAE, $$R^2$$, execution speed optimization. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -321,7 +321,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective:** Analyze news headline sentiment using NLP-powered ML models.  
 ✔ **Technologies:** `NLTK` `VADER`, `SpaCy` for Named Entity Recognition, word cloud visualization.  
 ✔ **Data Processing:** Web scraping with BeautifulSoup, structured storage in CSV format.  
-✔ **GUI Implementation:** PyQt5 interactive interface, asynchronous data fetching. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+✔ **GUI Implementation:** PyQt5 interactive interface, asynchronous data fetching. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -349,7 +349,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective:** Compare OpenCV-based chessboard reconstruction methods to AI-driven GAN models.  
 ✔ **Technologies:** `GAN`-based deep learning, `OpenCV` edge detection & contour mapping.  
 ✔ **Optimization:** GPU acceleration, batch processing, adversarial loss fine-tuning.  
-✔ **Evaluation:** Reconstruction accuracy benchmarks, performance improvements. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+✔ **Evaluation:** Reconstruction accuracy benchmarks, performance improvements. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -377,7 +377,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective:** Analyze real estate transactions using ML-based forecasting, classification, and clustering.  
 ✔ **Technologies:** `MongoDB` (PyMongo) for data storage, `Apache Airflow` for ML automation, `MLflow` for experiment tracking.  
 ✔ **ML Models:** SARIMAX forecasting, Neural Networks, Kohonen Maps, Random Forest classification.  
-✔ **Visualization & Deployment:** Comparative district analysis, cloud-based ML scalability. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+✔ **Visualization & Deployment:** Comparative district analysis, cloud-based ML scalability. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---  
 
@@ -406,7 +406,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective**: Develop an adaptive signal denoising framework using non-deep-learning techniques for real-time noise suppression. 
 ✔ **Technologies**: `NumPy` & `SciPy` for signal processing, `Statsmodels` for statistical modeling, `Scikit-learn` for evaluation metrics.  
 ✔ **Denoising Models**: Median-filtered variance estimation, correlation-based noise reduction, hybrid multi-stage filtering, beta-sigma adaptive resampling.  
-✔ **Visualization & Deployment**: RMSE-based performance benchmarking, ensemble fusion optimization, cloud-based scalability for real-time processing. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+✔ **Visualization & Deployment**: RMSE-based performance benchmarking, ensemble fusion optimization, cloud-based scalability for real-time processing. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
   
 ---
 
@@ -434,7 +434,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective**: Develop an efficient quantum optimization framework leveraging Qiskit for solving complex combinatorial problems.    
 ✔ **Technologies**: `Qiskit` for quantum circuit design, `IBM Quantum` for hardware execution, `NumPy` for classical pre-processing, `Matplotlib` for result visualization.    
 ✔ **Optimization Techniques**: Variational Quantum Eigensolver (VQE), Quantum Approximate Optimization Algorithm (QAOA), Grover’s Search for accelerated decision-making.  
-✔ **Implementation & Analysis**: Benchmarking quantum vs. classical optimization, hybrid quantum-classical workflow integration, error mitigation techniques for improved accuracy. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)  
+✔ **Implementation & Analysis**: Benchmarking quantum vs. classical optimization, hybrid quantum-classical workflow integration, error mitigation techniques for improved accuracy. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)  
 
 ---
 
@@ -463,7 +463,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective:** Design a **PyQt-GUI** to support users in **generating balanced Gauge Studies** using ANOVA techniques, ensuring measurement system repeatability and reproducibility.  
 ✔ **Technologies:**  `Python` for data analysis, `PyQt` for GUI development, `pandas` for CSV handling, `Matplotlib` for visualizations.  
 ✔ **Gauge R&R Techniques:** One-factor (operator precision) and Two-factor (operator + part variability), **PTR (Precision-to-Tolerance Ratio), SNR (Signal-to-Noise Ratio), Cp (Process Capability Index)** for measurement validation.     
-✔ **Implementation & Analysis:** Statistical validation, confidence interval estimation, **variance decomposition**, graphical insights, **XAI-based classification** for measurement reliability. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)  
+✔ **Implementation & Analysis:** Statistical validation, confidence interval estimation, **variance decomposition**, graphical insights, **XAI-based classification** for measurement reliability. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)  
 
 ---
 
@@ -493,7 +493,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective**: Build a modular encryption-decryption pipeline using Dagster that demonstrates DAG-based orchestration and multi-layered cryptographic transformations on user-defined plaintext.  
 ✔ **Technologies**:  `Python` for core logic, `Dagster` for orchestration, `Cryptography` library for encryption, `Pandas` for I/O structuring, `Dagit` UI for observability.   
 ✔ **Cryptographic Layers**: Vigenère cipher for lightweight obfuscation, AES-256 (CBC mode) for symmetric block encryption, RSA-OAEP for secure asymmetric key wrapping.   
-✔ **Pipeline Design & Implementation**: Type-safe DAG with two core ops (`encrypt_op`, `decrypt_op`), RSA key generation, real-time logging via Dagster context, structured CLI with argument parsing, and full decryption reversibility validation using Dagit interface. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)  
+✔ **Pipeline Design & Implementation**: Type-safe DAG with two core ops (`encrypt_op`, `decrypt_op`), RSA key generation, real-time logging via Dagster context, structured CLI with argument parsing, and full decryption reversibility validation using Dagit interface. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)  
 
 ---
 
@@ -522,7 +522,7 @@ Each project below provides **a detailed description, applied technologies, eval
 ✔ **Objective**: Develop an interactive, data-driven GUI for identifying and simulating crypto/forex arbitrage opportunities—spatial and triangular—designed for real-time analytics, visual mapping, and log-based insight.   
 ✔ **Technologies**:  `Python` for core logic,  `PyQt5` for GUI, `ccxt` for live exchange data, `Matplotlib` for spread plotting, `QGraphicsScene` for visualizing arbitrage loops.  
 ✔ **Trading Logic**: Spatial arbitrage (bid/ask delta across markets) and triangular arbitrage (e.g., USDT → BTC → ETH → USDT) with real-time profitability estimation, exchange routing, and trade simulation.  
-✔ **GUI Architecture & Features**: Modular layout with asset pair selector, live price table, auto-refresh engine, spread chart, trade simulator, triangular route visualizer, arbitrage log console, and CSV export support—complete with real-time updates and QTimer-based orchestration. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)  
+✔ **GUI Architecture & Features**: Modular layout with asset pair selector, live price table, auto-refresh engine, spread chart, trade simulator, triangular route visualizer, arbitrage log console, and CSV export support—complete with real-time updates and QTimer-based orchestration. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)  
 
 ---
 
@@ -565,7 +565,7 @@ Each project below provides **a detailed description, applied technologies, eval
 - Live Matplotlib plots with control limits, data markers, and red-highlighted violations  
 - Iteration logs for filtering routines and estimation feedback  
 - Synthetic data generator for demo-ready CSVs with curated anomalies  
-- Expandable log and export capability under future enhancements [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents) 
+- Expandable log and export capability under future enhancements [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents) 
 
 ---
 
@@ -629,7 +629,7 @@ Each project below provides **a detailed description, applied technologies, eval
 - SHAP & LIME integration for model interpretability  
 - Parallelization via ThreadPoolExecutor for scalable experimentation  
 - Hybrid ensemble across SARIMAX, ML, and DL models for multi-modal forecasting  
-- Memory-efficient caching using `functools.lru_cache` and `numpy.memmap` [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)  
+- Memory-efficient caching using `functools.lru_cache` and `numpy.memmap` [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)  
 
 ---  
 
@@ -717,7 +717,7 @@ Design a lightweight analytics pipeline for a mobile gaming app that collects mi
 ✔ Lightweight & Portable → Runs entirely on SQLite and Python  
 ✔ Extendable → Adaptable for LTV modeling, funnel analysis, and A/B testing
 
-This project transforms raw mobile telemetry into structured insights, bridging the gap between user behavior and marketing efficiency through SQL modeling, Python analysis, and visual storytelling. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)  
+This project transforms raw mobile telemetry into structured insights, bridging the gap between user behavior and marketing efficiency through SQL modeling, Python analysis, and visual storytelling. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)  
 
 ---
 
@@ -811,7 +811,7 @@ Design a modular, schema-aware analytics platform for multi-asset portfolio simu
 ✔ Reproducible Workflow → YAML + CSV autosaves ensure traceable analysis  
 ✔ Extendable Platform → Supports plugin injection, external model registration, and team-friendly workflows  
 
-This project transforms synthetic and real-world asset data into actionable insights through simulation, analysis, and visualization — bridging the gap between financial modeling and interactive exploration via Python, PyQt, and functional design. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents) 
+This project transforms synthetic and real-world asset data into actionable insights through simulation, analysis, and visualization — bridging the gap between financial modeling and interactive exploration via Python, PyQt, and functional design. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents) 
 
 ---
 
@@ -900,7 +900,7 @@ Develop a hybrid forecasting pipeline that fuses classical Kalman filtering, Sid
 ✔ Reproducible Workflow → CSV + PNG autosaves ensure traceable analysis  
 ✔ Extendable Platform → Supports new models, agent tools, and real-world data integration  
 
-This project bridges classical filtering, mathematical extrapolation, and quantum-inspired denoising into a unified forecasting pipeline. It empowers users to interact with complex analytics through a conversational interface, making advanced time series modeling accessible, explainable, and deployable. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents) 
+This project bridges classical filtering, mathematical extrapolation, and quantum-inspired denoising into a unified forecasting pipeline. It empowers users to interact with complex analytics through a conversational interface, making advanced time series modeling accessible, explainable, and deployable. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents) 
 
 ---
 
@@ -980,7 +980,7 @@ Design a modular, multi-method optimization assistant that solves linear program
 ✔ Reproducible Workflow → Exports solver paths and results for further analysis  
 ✔ Extendable Platform → Supports future integration of nonlinear solvers and hybrid models
 
-This project bridges classical optimization theory with modern GUI design, empowering users to interact with linear programming logic through a structured, intuitive interface. It showcases the power of symbolic parsing, solver orchestration, and real-time visualization — all built on Python, PyQt5, and modular solver libraries. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+This project bridges classical optimization theory with modern GUI design, empowering users to interact with linear programming logic through a structured, intuitive interface. It showcases the power of symbolic parsing, solver orchestration, and real-time visualization — all built on Python, PyQt5, and modular solver libraries. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -1066,7 +1066,7 @@ Design a modular, PyQt5‑powered GUI that ingests invoices and tax documents, p
 ✔ Extensible Architecture → Supports future integration of NLP, advanced anomaly scoring, and dashboard reporting  
 
 
-This project bridges financial document processing with modern GUI design, empowering users to interact with fraud detection logic through a structured, intuitive interface. It showcases the power of hybrid parsing, anomaly detection, and transparency features — all built on Python, PyQt5, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)  
+This project bridges financial document processing with modern GUI design, empowering users to interact with fraud detection logic through a structured, intuitive interface. It showcases the power of hybrid parsing, anomaly detection, and transparency features — all built on Python, PyQt5, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)  
 
 ---
 
@@ -1156,7 +1156,7 @@ Design a modular, Flask‑powered application that ingests weather data from API
 ✔ Governance‑Ready Workflow → Structured reports, logs, and metadata registries support compliance  
 ✔ Extensible Architecture → Supports future integration of advanced models, ESG metrics, and parallel inference  
 
-This project bridges weather forecasting with modern explainable AI and governance practices, empowering users to interact with ensemble predictions through a structured, intuitive Flask interface. It showcases the power of hybrid modeling, explainability, and transparency features — all built on Python, Flask, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+This project bridges weather forecasting with modern explainable AI and governance practices, empowering users to interact with ensemble predictions through a structured, intuitive Flask interface. It showcases the power of hybrid modeling, explainability, and transparency features — all built on Python, Flask, and modular analytics libraries. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -1242,7 +1242,7 @@ Design a modular, PyQt5‑powered application that simulates the robustness of r
 ✔ Governance‑Ready Workflow → Structured reports, logs, and datasets support compliance  
 ✔ Extensible Architecture → Supports future irregular geometries, parametric materials, and 3D visualization  
 
-This project bridges **engineering simulation with modern explainability and governance practices**, empowering users to interact with stress/heat analyses through a structured, intuitive GUI. It showcases the power of modular simulation, transparency, and stakeholder‑ready reporting — all built on Python, PyQt5, and reproducible analysis libraries. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+This project bridges **engineering simulation with modern explainability and governance practices**, empowering users to interact with stress/heat analyses through a structured, intuitive GUI. It showcases the power of modular simulation, transparency, and stakeholder‑ready reporting — all built on Python, PyQt5, and reproducible analysis libraries. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -1431,7 +1431,7 @@ The system emphasizes:
 ✔ Extensible Architecture → New sensors, formats, and protocols can be added  
 ✔ Digital Twin Ecosystem → Designed to pair with the Analyzer GUI  
 
-This project bridges **simulation, visualization, and governance**, enabling users to generate transparent, reproducible telemetry streams through a modern, intuitive GUI. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+This project bridges **simulation, visualization, and governance**, enabling users to generate transparent, reproducible telemetry streams through a modern, intuitive GUI. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -1645,7 +1645,7 @@ The system emphasizes:
 ✔ Extensible Architecture → New modules and visualizations can be added  
 ✔ Digital Twin Ecosystem → Designed to pair seamlessly with the Generator GUI  
 
-This project bridges **real‑time analytics, explainability, and governance**, enabling users to interpret telemetry streams through a structured, intuitive, and stakeholder‑friendly GUI. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+This project bridges **real‑time analytics, explainability, and governance**, enabling users to interpret telemetry streams through a structured, intuitive, and stakeholder‑friendly GUI. [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -1857,7 +1857,7 @@ The system emphasizes:
 ✔ Extensible → Add new languages, metrics, or pseudonym types  
 ✔ Consulting‑Grade → Ideal for demos, workshops, and client delivery  
 
-Pynonym bridges **data privacy, deterministic engineering, and reproducible ML workflows**, enabling organizations to anonymize sensitive data without sacrificing analytical value.  [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Pynonym bridges **data privacy, deterministic engineering, and reproducible ML workflows**, enabling organizations to anonymize sensitive data without sacrificing analytical value.  [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -2138,7 +2138,7 @@ Supports:
 ✔ Extensible → new panels, markers, or ML frameworks  
 ✔ Consulting‑Grade → ideal for demos, workshops, and client delivery  
 
-The MLflow Runner GUI bridges **ML experimentation, reproducibility, and lightweight MLOps**, enabling organizations to run, track, and manage ML experiments with clarity and confidence.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)  
+The MLflow Runner GUI bridges **ML experimentation, reproducibility, and lightweight MLOps**, enabling organizations to run, track, and manage ML experiments with clarity and confidence.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)  
 
 
 ---
@@ -2431,7 +2431,7 @@ Design a **local, offline‑capable, end‑to‑end data‑anonymization and syn
 ✔ **Extensible** → new tabs, rules, and scoring mechanisms can be added without redesign  
 ✔ **Consulting‑Grade** → ideal for privacy workshops, client demos, and internal tooling in data‑sensitive industries  
 
-The Data Anonymizer GUI bridges **data privacy, analytics enablement, and synthetic data generation**, enabling organizations to work with sensitive data safely, transparently, and reproducibly — all from a single local interface.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents) 
+The Data Anonymizer GUI bridges **data privacy, analytics enablement, and synthetic data generation**, enabling organizations to work with sensitive data safely, transparently, and reproducibly — all from a single local interface.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents) 
 
 ---
 
@@ -2709,7 +2709,7 @@ Outputs structured CSVs and plots.
 ✔ **Modular & Extensible** → future engines can be added  
 ✔ **Consulting‑Grade** → ideal for platform modernization and governance engagements  
 
-Project 26 bridges **OLTP, OLAP, and metadata governance** into a unified, modern architecture — enabling organizations to operate with stability, transparency, and analytical power.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents) 
+Project 26 bridges **OLTP, OLAP, and metadata governance** into a unified, modern architecture — enabling organizations to operate with stability, transparency, and analytical power.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents) 
 
 ---
 
@@ -2992,7 +2992,7 @@ The system emphasizes:
 ✔ **Modular & Extensible** — multi‑qubit ready  
 ✔ **Consulting‑Grade** — ideal for quantum‑security modernization  
 
-Project 27 bridges **fractional quantum mechanics, fuzzy control, QKD, QEC, and post‑quantum cryptography** into a unified, modern cryptographic architecture — enabling organizations to operate with **quantum‑era security, adaptivity, and entropy strength**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 27 bridges **fractional quantum mechanics, fuzzy control, QKD, QEC, and post‑quantum cryptography** into a unified, modern cryptographic architecture — enabling organizations to operate with **quantum‑era security, adaptivity, and entropy strength**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -3290,7 +3290,7 @@ The system emphasizes:
 ✔ Structured workspace for audits  
 ✔ Enterprise‑ready testing architecture  
 
-Project 28 bridges **code analysis, inference, test generation, execution, and visualization** into a unified, modern software‑quality stack — enabling organizations to operate with **deterministic testing, reproducible artifacts, and transparent quality assurance**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 28 bridges **code analysis, inference, test generation, execution, and visualization** into a unified, modern software‑quality stack — enabling organizations to operate with **deterministic testing, reproducible artifacts, and transparent quality assurance**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -3568,7 +3568,7 @@ The system emphasizes:
 ✔ stability‑driven decision support  
 ✔ enterprise‑ready graph analytics  
 
-Project 29 unifies **Bayesian inference, drift detection, cycle extraction, stability analysis, and visualization** into a modern, reproducible graph‑analytics stack — enabling organizations to operate with **probabilistic reasoning, transparent diagnostics, and stable cycle extraction**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 29 unifies **Bayesian inference, drift detection, cycle extraction, stability analysis, and visualization** into a modern, reproducible graph‑analytics stack — enabling organizations to operate with **probabilistic reasoning, transparent diagnostics, and stable cycle extraction**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -3828,7 +3828,7 @@ The system emphasizes:
 ✔ GDPR‑aligned anonymization stack  
 ✔ enterprise‑ready privacy engineering  
 
-Project 30 unifies **text anonymization, pseudonymization, synthetic‑data generation, and privacy‑metric evaluation** into a modern, reproducible anonymization pipeline — enabling organizations to operate with **structured privacy guarantees, reproducible workflows, and compliant data‑processing architectures**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 30 unifies **text anonymization, pseudonymization, synthetic‑data generation, and privacy‑metric evaluation** into a modern, reproducible anonymization pipeline — enabling organizations to operate with **structured privacy guarantees, reproducible workflows, and compliant data‑processing architectures**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -4074,7 +4074,7 @@ The system emphasizes:
 ✔ JSON‑based experiment tracking for governance  
 ✔ explainable, auditable predictive‑maintenance modeling  
 
-Project 31 unifies **feature engineering, ensemble learning, hyperparameter optimization, and reproducible orchestration** into a modern, auditable ML pipeline — enabling organizations to operate with **transparent model governance, reproducible workflows, and sustainable predictive‑maintenance analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 31 unifies **feature engineering, ensemble learning, hyperparameter optimization, and reproducible orchestration** into a modern, auditable ML pipeline — enabling organizations to operate with **transparent model governance, reproducible workflows, and sustainable predictive‑maintenance analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -4355,7 +4355,7 @@ The system emphasizes:
 ✔ auditable performance improvements  
 ✔ domain‑agnostic applicability (ML, scientific, quantum)  
 
-Project 32 unifies **static analysis, dynamic profiling, automated code generation, and reproducible benchmarking** into a modern, auditable memory‑optimization pipeline — enabling organizations to operate with **transparent performance governance, reproducible workflows, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 32 unifies **static analysis, dynamic profiling, automated code generation, and reproducible benchmarking** into a modern, auditable memory‑optimization pipeline — enabling organizations to operate with **transparent performance governance, reproducible workflows, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -4652,7 +4652,7 @@ The system emphasizes:
 ✔ audit‑ready metadata & logs  
 ✔ domain‑agnostic applicability (HPC, quantum, hybrid research)  
 
-Project 33 unifies **static analysis, deterministic Slurm generation, secure credential handling, and reproducible hybrid execution** into a modern, auditable orchestration pipeline — enabling organizations to operate with **transparent workflow governance, reproducible hybrid computation, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 33 unifies **static analysis, deterministic Slurm generation, secure credential handling, and reproducible hybrid execution** into a modern, auditable orchestration pipeline — enabling organizations to operate with **transparent workflow governance, reproducible hybrid computation, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -4949,7 +4949,7 @@ The system emphasizes:
 ✔ audit‑ready metadata & logs  
 ✔ domain‑agnostic applicability (ML, HPC, quantum, hybrid research)  
 
-Project 34 unifies **deterministic ONNX export, backend‑agnostic conversion, cloud‑native repository generation, and reproducible scientific governance** into a modern, auditable model‑lifecycle pipeline — enabling organizations to operate with **transparent workflow governance, reproducible ML computation, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 34 unifies **deterministic ONNX export, backend‑agnostic conversion, cloud‑native repository generation, and reproducible scientific governance** into a modern, auditable model‑lifecycle pipeline — enabling organizations to operate with **transparent workflow governance, reproducible ML computation, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -5248,7 +5248,7 @@ The system emphasizes:
 ✔ audit‑ready metadata & logs  
 ✔ domain‑agnostic applicability (ML, HPC, quantum, hybrid research)  
 
-Project 35 unifies **Crossplane resource automation, KServe inference orchestration, drift/performance monitoring, and reproducible scientific governance** into a modern, auditable cloud‑native inference pipeline — enabling organizations to operate with **transparent workflow governance, reproducible ML computation, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 35 unifies **Crossplane resource automation, KServe inference orchestration, drift/performance monitoring, and reproducible scientific governance** into a modern, auditable cloud‑native inference pipeline — enabling organizations to operate with **transparent workflow governance, reproducible ML computation, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -5555,7 +5555,7 @@ The system emphasizes:
 ✔ audit‑ready metadata & logs  
 ✔ domain‑agnostic applicability (ML, HPC, enterprise, scientific research)  
 
-Project 36 unifies **dependency analysis, wheel inspection, documentation retrieval, compatibility evaluation, and reproducible build‑report generation** into a modern, auditable Python dependency‑intelligence pipeline — enabling organizations to operate with **transparent workflow governance, reproducible Python computation, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 36 unifies **dependency analysis, wheel inspection, documentation retrieval, compatibility evaluation, and reproducible build‑report generation** into a modern, auditable Python dependency‑intelligence pipeline — enabling organizations to operate with **transparent workflow governance, reproducible Python computation, and sustainable scientific‑computing analytics**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -5781,7 +5781,7 @@ inspect → build → deploy → test → visualize
 ✔ audit‑ready operational transparency  
 ✔ domain‑agnostic applicability (ML, HPC, enterprise, scientific research)  
 
-Project 37 combines **GUI‑based orchestration, Streamlit‑based visualization, and API‑driven deployment automation** into a modern, reproducible container‑management ecosystem for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 37 combines **GUI‑based orchestration, Streamlit‑based visualization, and API‑driven deployment automation** into a modern, reproducible container‑management ecosystem for scientific and enterprise computing.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -5985,7 +5985,7 @@ check artifact → load or regenerate → live demo → live service → consoli
 ✔ fully documented toolchain and correctness-bug resolution history  
 ✔ domain-agnostic applicability (TLS/PKI, code signing, firmware, certificate infrastructure)  
 
-Project 38 combines **reproducible benchmarking, algorithm-agnostic abstraction, and live-service demonstration** into a documented, teachable post-quantum signature migration reference for security engineering and consulting contexts.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+Project 38 combines **reproducible benchmarking, algorithm-agnostic abstraction, and live-service demonstration** into a documented, teachable post-quantum signature migration reference for security engineering and consulting contexts.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
@@ -6203,10 +6203,10 @@ Test results → Markdown report → GitHub Step Summary → engineer-facing dia
 ✔ domain-agnostic applicability across APIs, GUIs, data pipelines, ML services, and internal tooling  
 
 Project 39 combines **environment isolation, multi-version validation, strict quality enforcement, and cache-optimized automation** into a documented, reusable CI/CD reference for DevOps, 
-platform engineering, and enterprise software delivery contexts.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+platform engineering, and enterprise software delivery contexts.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
 ## **Closing Thoughts**
-These projects illustrate a **diverse set of AI-driven analytical techniques**, spanning **finance, security, NLP, forecasting, image processing, and real estate analytics**. By leveraging **advanced ML and deep learning methods**, these studies offer insights into **pattern recognition, predictive modeling, optimization, and automated ML pipelines**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#table-of-contents)
+These projects illustrate a **diverse set of AI-driven analytical techniques**, spanning **finance, security, NLP, forecasting, image processing, and real estate analytics**. By leveraging **advanced ML and deep learning methods**, these studies offer insights into **pattern recognition, predictive modeling, optimization, and automated ML pipelines**.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
