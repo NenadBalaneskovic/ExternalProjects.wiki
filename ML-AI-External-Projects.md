@@ -6649,7 +6649,7 @@ Prompt Submission → Exact Prompt Lookup in SQLite → Reuse Existing Session (
 
 ✔ transparent documentation of real free-tier constraints and architectural trade-offs
 
-Project 41 combines **keyword intent routing, official API-key transport, multi-sample self-consistency diagnostics, SQLite trajectory tracking, and a PyQt6 dashboard** into a practical desktop tool for evaluating response consistency and exporting structured telemetry.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/External-ML-AI-Projects#table-of-contents)
+Project 41 combines **keyword intent routing, official API-key transport, multi-sample self-consistency diagnostics, SQLite trajectory tracking, and a PyQt6 dashboard** into a practical desktop tool for evaluating response consistency and exporting structured telemetry.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
