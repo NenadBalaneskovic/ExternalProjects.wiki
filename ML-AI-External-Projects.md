@@ -102,6 +102,7 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 40. [Project 39: Universal CI/CD GitHub Pipeline v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki#-project-39-universal-cicd-github-pipeline-v10)
 41. [Project 40: Physical Hallucination Sandbox](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-40-physical-hallucination-sandbox--gui-backend-blueprint-v10)
 42. [Project 41: AI-Agent Orchestration GUI v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-41-ai-agent-orchestration-gui-v10)
+43. [Project 42: GMX-Downloader-GUI v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-42-gmx-downloader-gui-v10)
 
 ---
 
