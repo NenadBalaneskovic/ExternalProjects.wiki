@@ -6657,11 +6657,10 @@ Project 41 combines **keyword intent routing, official API-key transport, multi-
 
 ### 📌 Project 42: GMX-Downloader-GUI v1.0
 
-🔗 [Project Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/571b6c0dd38c769c997c5d64a883e40d7af2a866/GMX_Downloader/project_42_gmx_downloader_gui.md#9-references)
+🔗 [Project Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/571b6c0dd38c769c997c5d64a883e40d7af2a866/GMX_Downloader/project_42_gmx_downloader_gui.md)
 
 ```plaintext
 42. "GMX-Downloader-GUI v1.0 – Safe Read-Only IMAP4_SSL Mailbox Archiving, MIME/HTML Parsing, JSON Deduplication & Intent Classification, Tkinter/PyQt5 Desktop GUI, and PyInstaller Packaging"
-
 ```
 
 > ## **Executive Summary**
