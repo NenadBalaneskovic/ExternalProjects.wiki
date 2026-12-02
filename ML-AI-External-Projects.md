@@ -103,6 +103,7 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 41. [Project 40: Physical Hallucination Sandbox](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-40-physical-hallucination-sandbox--gui-backend-blueprint-v10)
 42. [Project 41: AI-Agent Orchestration GUI v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-41-ai-agent-orchestration-gui-v10)
 43. [Project 42: GMX-Downloader-GUI v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-42-gmx-downloader-gui-v10)
+44. [Project 43: Tests of EvidentlyAI's Data Drift Detection]()
 
 ---
 
@@ -6847,6 +6848,224 @@ User Action (Load Folders / Download / Convert) → Background Worker or Slot �
 ✔ transparent documentation of GMX IMAP prerequisites, modular refactoring, and v1.1+ hardening roadmap
 
 Project 42 combines **encrypted `IMAP4_SSL` retrieval, `Message-ID` deduplication, intent classification, `.eml`/`.txt`/`.xml`/`.pdf` conversion, live multi-sink logging, and `PyInstaller` desktop packaging** into a practical local email archiving tool.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
+
+---
+
+### 📌 Project 43: Tests of EvidentlyAI's Data Drift Detection
+
+🔗 [Project Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/454b9b9018d780696d292435b457918919e55f56/EvidentlyAI_Tests/Project43_EvidentlyAI_Data_Drift_Detection.md)
+
+```plaintext
+43. "Tests of EvidentlyAI's Data Drift Detection – Multi-Method Statistical Drift Benchmarking, Podman-Orchestrated Apache Airflow Pipeline, and Automated Markdown Telemetry Reporting"
+```
+
+> ## **Executive Summary**
+> 
+> 
+> ### **The Covariate Shift, Large-Sample Sensitivity & Container Parity Challenge**
+> 
+> 
+> MLOps engineers validating automated data drift monitoring across local Windows workstations and Linux target servers (`vpc23`) face a growing operational gap between ad-hoc notebook experiments and production-ready scheduled pipelines:
+> 
+> 
+> | **Pain Point** | **Impact** |
+> | --- | --- |
+> | Drift logic locked inside interactive Jupyter cells | Code duplication and divergence between notebook experiments and scheduled Airflow tasks |
+> | Large-sample p-value hypersensitivity in single hypothesis tests | Two-sample KS tests reject (`p <= 0.0001`) on nearly every column at `N ~ 20.6k`, causing alert fatigue |
+> | Unpinned runtime dependencies (`pandas 3.x` vs. `evidently 0.7.23`) | Startup `ImportError` breakages and permission issues when installing packages dynamically in containers |
+> | Windows bind-mount syntax and Jupyter checkpoint discovery | Podman colon-parsing failures on drive letters (`D:`) and accidental Airflow execution of `.ipynb_checkpoints` |
+> | Single-file report overwrites without run history | Lack of historical audit trails when repeated DAG runs write to one static Markdown path|
+> 
+> 
+> These issues undermine:
+> * statistical precision when separating true covariate shift from negligible distributional noise
+> * environment parity between local Windows 11 PoCs and target Linux hosts (`vpc23`)
+> * deterministic container startup and dependency resolution
+> * clean DAG discovery free of hidden Jupyter checkpoint artifacts
+> * auditable, shareable drift reporting across interactive and scheduled runs
+> 
+> 
+> 
+> 
+> ### **Solution Overview**
+> 
+> 
+> **Project 43 introduces a decoupled, containerized data drift detection proof-of-concept** that pairs **EvidentlyAI (`0.7.23`)** with **Apache Airflow (`2.10.2`)** inside a **Podman Compose** stack on Windows 11:
+> 
+> 
+> * **Shared Statistical Drift Core (`drift_job.py`)** centralizing dataset loading, `DataDefinition` schema binding, multi-method `Report` execution, and Markdown report generation
+> * **Multi-Method Statistical Triangulation** evaluating every numerical feature across Normed Wasserstein Distance, Population Stability Index (`PSI`), Jensen-Shannon Divergence (`JSD`), and the Two-Sample Kolmogorov-Smirnov (`KS`) test
+> * **Podman Compose Container Stack (`podman/compose.yaml`)** orchestrating `postgres:16-alpine` plus `airflow-init`, `airflow-scheduler` (`LocalExecutor`), and `airflow-webserver` (`localhost:8080`) with long-syntax Windows bind mounts
+> * **Airflow Orchestration DAG (`dags/drift_dag.py`)** invoking `run_drift_job()` via `PythonOperator`, pushing the resolved output path to XCom, and filtering `.ipynb_checkpoints` via `dags/.airflowignore`
+> * **Interactive Verification Notebook (`EvidentlAI_Tests.ipynb`)** validating raw metric payloads (`119` metrics across 8 features), CLI/UI DAG execution, and clean container lifecycle management
+> 
+> 
+> 
+> 
+> The system unifies:
+> | **Subsystem** | **Functionality** |
+> | --- | --- |
+> | Shared Drift Engine (`drift_job.py`) | Loads California Housing (`8,965` reference vs. `11,675` current rows), injects synthetic `MedInc` shift, runs Evidently `Report`, and writes `drift_report.md` |
+> | Multi-Method Evaluator (`COMPARISON_METHODS`) | Evaluates directional thresholds (`>= 0.10` for `wasserstein`, `psi`, `jensenshannon`; `< 0.05` for `ks` p-values) across all 8 numerical features |
+> | Markdown Report Serializer (`write_markdown_report`) | Compiles UTC timestamps, dataset row counts, `DriftedColumnsCount` (`6/8` = `75.00%`), a pivoted feature comparison table, and a 40-row detail table |
+> | Airflow DAG (`dags/drift_dag.py`) | Defines `evidentlyAI_data_drift_poc` with lazy imports inside `_execute_drift_job()` and returns `/opt/project/outputs/drift_report.md` via XCom |
+> | Podman Stack (`podman/compose.yaml`) | Runs Postgres 16 + Airflow 2.10.2 (`LocalExecutor`) with `D:/EvidentlyAI_Tests/drift-poc` bind-mounted to `/opt/project` |
+> | DAG Discovery Hygiene (`dags/.airflowignore`) | Excludes `.ipynb_checkpoints` so Jupyter autosaves are never parsed or executed as duplicate Airflow DAGs |
+> | Interactive Sandbox (`EvidentlAI_Tests.ipynb`) | Tests standalone report generation, raw metric inspection, Airflow CLI triggers, and Podman startup/teardown workflows|
+> 
+> 
+> ### **Business Impact**
+> 
+> 
+> Project 43 enables MLOps and data science teams to:
+> * **eliminate code drift between exploration and production** by calling the exact same `drift_job.py` module from both Jupyter notebooks and Airflow tasks
+> * **reduce false-positive drift alerts on large datasets** by triangulating KS p-values against effect-size metrics (`PSI`, `JSD`, and normed `Wasserstein` distance)
+> * **validate Linux Airflow DAGs locally on Windows 11** using Podman containers without installing `apache-airflow` into the host Conda environment
+> * **achieve bidirectional host-container artifact sync** so reports written to `/opt/project/outputs/drift_report.md` appear immediately on the Windows host
+> * **de-risk server rollouts (`vpc23`)** by surfacing dependency pinning (`pandas < 3`) and `.airflowignore` hygiene issues in an isolated sandbox first
+> 
+> 
+> 
+> 
+> ### **Consulting Relevance**
+> 
+> 
+> Project 43 operationalizes:
+> * decoupled Python architecture separating statistical drift logic from workflow schedulers
+> * multi-metric distributional monitoring (`Wasserstein`, `PSI`, `JSD`, `KS`) for tabular ML pipelines
+> * container-based Airflow local development (`Podman` + `LocalExecutor` + `PostgreSQL`) on Windows/WSL2
+> * XCom artifact path tracking and structured Markdown telemetry reporting
+> * empirical diagnosis of large-sample statistical power vs. practical significance
+> * pre-deployment hardening checklists for target Linux infrastructure (`vpc23`)
+> 
+> 
+> 
+> 
+> Applicable to:
+> * production ML model monitoring and covariate shift alerting pipelines
+> * MLOps platform validation and containerized Airflow PoCs
+> * tabular data quality and statistical drift benchmarking
+> * hybrid Windows-to-Linux deployment workflows (`Podman` / `Docker Compose`)
+> * automated governance and audit-ready Markdown drift reporting
+> 
+> 
+> 
+> 
+> ### **Compliance / ESG / Risk Management**
+> 
+> 
+> Project 43 supports:
+> * **algorithmic risk & model governance** by continuously detecting input distribution shifts (`6/8` features, `75.00%` share) before silent prediction degradation occurs
+> * **reproducible, auditable drift records** via UTC-stamped Markdown reports capturing exact sample sizes, thresholds, directional rules, and per-feature scores
+> * **dependency & build determinism** by identifying and pinning `evidently==0.7.23` with `pandas==2.3.3` (`< 3.0.0`) to prevent upstream ABI breakages
+> * **environment isolation & least-privilege execution** by running Airflow daemons inside VM-isolated Podman containers as the non-root `airflow` user
+> * **scheduler hygiene & operational safety** through explicit `.airflowignore` rules preventing unintended execution of checkpoint files
+> 
+> 
+> 
+> 
+> The system ensures that data drift monitoring remains **statistically calibrated, container-reproducible, and operationally transparent**, aligning with reliable MLOps engineering standards.
+> 
+> 
+
+#### 📝 **Description**
+
+Project 43 simulates the role of an **MLOps / Data Engineering Specialist** building a **containerized data drift detection pipeline** with **EvidentlyAI (`0.7.23`)** and **Apache Airflow (`2.10.2`)** orchestrated via **Podman Compose** on Windows 11 in preparation for deployment to `vpc23`.
+
+The system integrates:
+
+* **Dependency & Environment Layer (`requirements.txt`, `podman/compose.yaml`)** pinning `evidently>=0.7.0,<0.8.0` and `pandas>=2.0.0,<3.0.0` across a four-container Postgres + Airflow stack
+* **Shared Drift & Reporting Engine (`drift_job.py`)** loading the California Housing benchmark (`8,965` reference vs. `11,675` current rows), running `DataDriftPreset`, `DataSummaryPreset`, and four `ValueDrift` methods per feature, and writing `outputs/drift_report.md`
+* **Airflow Orchestration Layer (`dags/drift_dag.py`, `dags/.airflowignore`)** defining `evidentlyAI_data_drift_poc` with lazy task imports, `PythonOperator` execution, XCom output path logging, and checkpoint exclusion
+* **Interactive Verification Notebook (`EvidentlAI_Tests.ipynb`)** executing standalone report runs, inspecting `119` raw Evidently metrics, and documenting Podman/Airflow operational procedures
+
+
+
+#### ✔ **Core Components**
+
+##### **Module A — Containerized Infrastructure (`podman/compose.yaml`, `requirements.txt`)**
+
+* Four-service Compose topology (`postgres:16-alpine`, `airflow-init`, `airflow-scheduler`, `airflow-webserver`) running `apache/airflow:2.10.2-python3.12` with `LocalExecutor`
+* Healthcheck-gated database migration (`pg_isready`) and idempotent admin user provisioning (`admin` / `admin`)
+* Explicit long-syntax bind mounts (`type: bind`) mapping `D:/EvidentlyAI_Tests/drift-poc` to `/opt/project` so DAGs and output reports synchronize seamlessly between host and container
+
+
+
+##### **Module B — Multi-Method Statistical Drift Core (`drift_job.py`)**
+
+* Spatial dataset split (`Longitude <= -119.5` vs. `> -119.5`) paired with synthetic affine drift on `MedInc` (`* 1.35 + 1.2`) across 8 numerical features (excluding `MedHouseVal`)
+* Unified metric parser (`_parse_all_metrics`) normalizing Evidently method strings and applying directional threshold logic (`>= 0.10` for `wasserstein`, `psi`, `jensenshannon`; `< 0.05` for `ks` p-values)
+* Structured Markdown generator (`write_markdown_report`) producing dataset summaries, threshold rules, a pivoted feature comparison matrix, and a 40-row detail table
+
+
+
+##### **Module C — Airflow DAG & Discovery Hygiene (`dags/drift_dag.py`, `dags/.airflowignore`)**
+
+* Dynamic `PROJECT_ROOT` resolution (`Path(__file__).resolve().parent.parent`) and lazy `run_drift_job` import inside `_execute_drift_job()` to keep DAG parsing fast and isolated
+* Manual trigger configuration (`schedule=None`, `catchup=False`) with XCom `return_value` reporting `/opt/project/outputs/drift_report.md`
+* Explicit `.airflowignore` rule excluding `.ipynb_checkpoints` so Jupyter autosaves never trigger broken imports
+
+
+
+##### **Module D — Interactive Notebook & UI Validation (`EvidentlAI_Tests.ipynb`, Airflow UI)**
+
+* Notebook cells verifying `evidently 0.7.23`, generating `drift_report.md`, and inspecting `119` raw metric entries (`DriftedColumnsCount` = `6.0` / `75.00%`)
+* Full Airflow localhost UI (`http://localhost:8080`) verification across Sign-In, XCom output, Task Instance Duration (`7.82s` total / `0.19s` queued), Calendar view, and Event Logs
+
+
+
+#### ✔ **Technologies Used**
+
+| Domain | Technologies |
+| --- | --- |
+| Drift Detection & Stats | EvidentlyAI (`0.7.23`: `DataDefinition`, `Dataset`, `Report`, `DataDriftPreset`, `DataSummaryPreset`, `ValueDrift`, `DriftedColumnsCount`), SciPy, scikit-learn |
+| Workflow Orchestration | Apache Airflow (`2.10.2`, `LocalExecutor`, `PythonOperator`, XCom, `.airflowignore`) |
+| Containerization & DB | Podman (`podman-compose`, WSL2 VM on Windows 11), PostgreSQL (`16-alpine`) |
+| Data & Serialization | Python `3.12`, pandas (`2.3.3`, `< 3.0.0`), NumPy, GitHub-Flavored Markdown (`.md`) |
+| Interactive Tooling | Jupyter Notebook (`EvidentlAI_Tests.ipynb`), PowerShell CLI|
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Statistical Drift & Reporting Pipeline
+
+`fetch_california_housing` → Spatial Split (`8,965` ref / `11,675` cur) + Synthetic `MedInc` Shift → `Evidently Report` (`DataDriftPreset` + `DataSummaryPreset` + `4` `ValueDrift` methods × `8` features) → Directional Threshold Evaluation → `outputs/drift_report.md`
+
+##### ✔ Containerized Airflow Orchestration Flow
+
+Windows Host (`D:\EvidentlyAI_Tests\drift-poc`) → Bind Mount `/opt/project` → `airflow-scheduler` (`LocalExecutor`) runs `evidentlyAI_data_drift_poc` → `_execute_drift_job()` invokes `drift_job.run_drift_job()` → Writes `/opt/project/outputs/drift_report.md` & pushes path to XCom
+
+##### ✔ Dual-Entrypoint Execution Model
+
+* **Interactive Mode (`EvidentlAI_Tests.ipynb`):** Direct Python import of `drift_job` for rapid metric inspection (`119` metrics) and CLI testing
+* **Scheduled / UI Mode (`dags/drift_dag.py`):** Airflow `PythonOperator` execution monitored via `http://localhost:8080` (Grid, Task Duration, Event Log, XCom)
+
+
+
+#### 📊 **Observations from Real‑World Use**
+
+* `6 of 8` features (`75.00%`) were flagged under normed Wasserstein (`>= 0.10`), confirming clear detection of spatial drift (`Latitude`, `Longitude`) and synthetic `MedInc` shift
+* two-sample `ks` flagged all `8/8` features (`p <= 0.0001`) at `N ~ 20.6k` (including `AveBedrms` and `AveOccup` with tiny shifts), whereas `psi` and `jensenshannon` agreed on every feature (`4/8` drifted) and filtered large-sample noise
+* `pandas 3.1.2` caused an `ImportError` against `evidently 0.7.23` until pinned to `< 3` (`2.3.3`) via `python -m pip`, and direct `pip` failed with `Permission denied` for the `airflow` user
+* Airflow scanning `dags/.ipynb_checkpoints/drift_dag-checkpoint.py` caused `No module named 'drift_job'` until `.airflowignore` excluded `.ipynb_checkpoints` and checkpoint folders were removed
+* the Airflow task `run_evidently_drift_report` completed in `7.82s` (`0.19s` queued) with `/opt/project/outputs/drift_report.md` returned via XCom and synced to the host
+
+
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ decoupled `drift_job.py` module shared across Jupyter notebooks and Airflow `PythonOperator` tasks
+
+✔ multi-method drift triangulation (`wasserstein`, `psi`, `jensenshannon`, `ks`) with explicit `>=` and `<` threshold rules
+
+✔ Podman Compose stack (`Postgres 16` + `Airflow 2.10.2` `LocalExecutor`) with long-syntax Windows bind mounts
+
+✔ `.airflowignore` checkpoint protection and verified `pandas < 3` / `evidently 0.7.23` compatibility
+
+✔ automated Markdown report generation (`drift_report.md`) and Airflow UI/XCom/Event Log observability
+
+✔ concrete hardening roadmap for `vpc23` (custom `Containerfile`, parameterized data sources, versioned reports, and alerting)
+
+Project 43 combines **multi-method EvidentlyAI drift evaluation, Podman-orchestrated Apache Airflow execution, and structured Markdown reporting** into a validated, reproducible MLOps workflow ready for hardening on `vpc23`.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
