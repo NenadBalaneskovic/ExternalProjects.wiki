@@ -6865,7 +6865,7 @@ Project 42 combines **encrypted `IMAP4_SSL` retrieval, `Message-ID` deduplicatio
 > ### **The Covariate Shift, Large-Sample Sensitivity & Container Parity Challenge**
 > 
 > 
-> MLOps engineers validating automated data drift monitoring across local Windows workstations and Linux target servers (`vpc23`) face a growing operational gap between ad-hoc notebook experiments and production-ready scheduled pipelines:
+> MLOps engineers validating automated data drift monitoring across local Windows workstations and Linux target servers (in air-gapped environments) face a growing operational gap between ad-hoc notebook experiments and production-ready scheduled pipelines:
 > 
 > 
 > | **Pain Point** | **Impact** |
@@ -6879,7 +6879,7 @@ Project 42 combines **encrypted `IMAP4_SSL` retrieval, `Message-ID` deduplicatio
 > 
 > These issues undermine:
 > * statistical precision when separating true covariate shift from negligible distributional noise
-> * environment parity between local Windows 11 PoCs and target Linux hosts (`vpc23`)
+> * environment parity between local Windows 11 PoCs and target Linux hosts (in air-gapped environments)
 > * deterministic container startup and dependency resolution
 > * clean DAG discovery free of hidden Jupyter checkpoint artifacts
 > * auditable, shareable drift reporting across interactive and scheduled runs
@@ -6922,7 +6922,7 @@ Project 42 combines **encrypted `IMAP4_SSL` retrieval, `Message-ID` deduplicatio
 > * **reduce false-positive drift alerts on large datasets** by triangulating KS p-values against effect-size metrics (`PSI`, `JSD`, and normed `Wasserstein` distance)
 > * **validate Linux Airflow DAGs locally on Windows 11** using Podman containers without installing `apache-airflow` into the host Conda environment
 > * **achieve bidirectional host-container artifact sync** so reports written to `/opt/project/outputs/drift_report.md` appear immediately on the Windows host
-> * **de-risk server rollouts (`vpc23`)** by surfacing dependency pinning (`pandas < 3`) and `.airflowignore` hygiene issues in an isolated sandbox first
+> * **de-risk server rollouts (in air-gapped environments)** by surfacing dependency pinning (`pandas < 3`) and `.airflowignore` hygiene issues in an isolated sandbox first
 > 
 > 
 > 
@@ -6936,7 +6936,7 @@ Project 42 combines **encrypted `IMAP4_SSL` retrieval, `Message-ID` deduplicatio
 > * container-based Airflow local development (`Podman` + `LocalExecutor` + `PostgreSQL`) on Windows/WSL2
 > * XCom artifact path tracking and structured Markdown telemetry reporting
 > * empirical diagnosis of large-sample statistical power vs. practical significance
-> * pre-deployment hardening checklists for target Linux infrastructure (`vpc23`)
+> * pre-deployment hardening checklists for target Linux infrastructure (in air-gapped environments)
 > 
 > 
 > 
@@ -6970,7 +6970,7 @@ Project 42 combines **encrypted `IMAP4_SSL` retrieval, `Message-ID` deduplicatio
 
 #### 📝 **Description**
 
-Project 43 simulates the role of an **MLOps / Data Engineering Specialist** building a **containerized data drift detection pipeline** with **EvidentlyAI (`0.7.23`)** and **Apache Airflow (`2.10.2`)** orchestrated via **Podman Compose** on Windows 11 in preparation for deployment to `vpc23`.
+Project 43 simulates the role of an **MLOps / Data Engineering Specialist** building a **containerized data drift detection pipeline** with **EvidentlyAI (`0.7.23`)** and **Apache Airflow (`2.10.2`)** orchestrated via **Podman Compose** on Windows 11 in preparation for deployment to air-gapped environments.
 
 The system integrates:
 
@@ -7063,9 +7063,9 @@ Windows Host (`D:\EvidentlyAI_Tests\drift-poc`) → Bind Mount `/opt/project` �
 
 ✔ automated Markdown report generation (`drift_report.md`) and Airflow UI/XCom/Event Log observability
 
-✔ concrete hardening roadmap for `vpc23` (custom `Containerfile`, parameterized data sources, versioned reports, and alerting)
+✔ concrete hardening roadmap for air-gapped environments (custom `Containerfile`, parameterized data sources, versioned reports, and alerting)
 
-Project 43 combines **multi-method EvidentlyAI drift evaluation, Podman-orchestrated Apache Airflow execution, and structured Markdown reporting** into a validated, reproducible MLOps workflow ready for hardening on `vpc23`.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
+Project 43 combines **multi-method EvidentlyAI drift evaluation, Podman-orchestrated Apache Airflow execution, and structured Markdown reporting** into a validated, reproducible MLOps workflow ready for hardening in air-gapped environments.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
