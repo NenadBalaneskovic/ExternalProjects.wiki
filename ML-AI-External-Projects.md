@@ -7072,7 +7072,7 @@ Project 43 combines **multi-method EvidentlyAI drift evaluation, Podman-orchestr
 
 ### 📌 Project 44: Tests of NannyML's Drift Detection & Label-Free Performance Estimation
 
-🔗 [Project Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/f7929f8e2314449080f24f7b635fc75f77fee599/NannyML_Tests/Project_44_NannyML_Report.mdd)
+🔗 [Project Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/f7929f8e2314449080f24f7b635fc75f77fee599/NannyML_Tests/Project_44_NannyML_Report.md)
 
 ```plaintext
 44. "Tests of NannyML's Drift Detection & Label-Free Performance Estimation – Chunk-Based Statistical Monitoring, Multivariate PCA Reconstruction, Direct Loss Estimation (DLE), and Podman-Orchestrated Airflow Pipeline"
