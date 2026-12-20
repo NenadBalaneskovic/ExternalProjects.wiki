@@ -105,7 +105,7 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 43. [Project 42: GMX-Downloader-GUI v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-42-gmx-downloader-gui-v10)
 44. [Project 43: Tests of EvidentlyAI's Data Drift Detection](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-43-tests-of-evidentlyais-data-drift-detection)  
 45. [Project 44: Tests of NannyML's Drift Detection](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-44-tests-of-nannymls-drift-detection--label-free-performance-estimation)  
-46. [Project 45: MLflow-Airflow-ISVC-Pipeline (KServe-like)]()
+46. [Project 45: MLflow-Airflow-ISVC-Pipeline (KServe-like)](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-45-mlflow-airflow-isvc-pipeline-kserve-like)
 
 ---
 
