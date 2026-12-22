@@ -124,6 +124,10 @@ Machine learning is becoming a crucial tool in **physics, finance, and scientifi
     <img src="https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/linux_detective.png" width="300" height="300" style="display:inline-block; margin-right:10px;">
 </p> 
 
+### 2026–2027 Season Chronicle - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/782421459f8a0d77d342197e35d11a14861563bb/AI_ML_Season_2026_2027_Review.md)
+This section contains high‑level, chronological, and cross‑project analyses of the ML/AI engineering work conducted between February 2026 and February 2027. 
+These reviews provide scientific, technological, practical, and stakeholder‑oriented insights into the evolution of the portfolio, culminating in the Cloud-Native Zero-to-GitOps Learning Lab (Project 46). [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
+
 ### 2025–2026 Season Chronicle - [Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/ed1ac497386affb933f5cacf2ff95793217b4aea/ML_AI_Season_2025_2026_Review.md)
 This section contains high‑level, chronological, and cross‑project analyses of the ML/AI engineering work conducted between February 2025 and February 2026. 
 These reviews provide scientific, technological, practical, and stakeholder‑oriented insights into the evolution of the portfolio, culminating in the Digital Twin Ecosystem (Projects 21 & 22). [[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
