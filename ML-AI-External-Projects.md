@@ -105,7 +105,8 @@ their pdf reports become available. [[<<]](https://github.com/NenadBalaneskovic/
 43. [Project 42: GMX-Downloader-GUI v1.0](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-42-gmx-downloader-gui-v10)
 44. [Project 43: Tests of EvidentlyAI's Data Drift Detection](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-43-tests-of-evidentlyais-data-drift-detection)  
 45. [Project 44: Tests of NannyML's Drift Detection](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-44-tests-of-nannymls-drift-detection--label-free-performance-estimation)  
-46. [Project 45: MLflow-Airflow-ISVC-Pipeline (KServe-like)](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-45-mlflow-airflow-isvc-pipeline-kserve-like)
+46. [Project 45: MLflow-Airflow-ISVC-Pipeline (KServe-like)](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#-project-45-mlflow-airflow-isvc-pipeline-kserve-like)  
+47. [Project 46: Cloud-Native Coffee Tracker (Zero-to-GitOps Learning Lab - Course 1)]()
 
 ---
 
@@ -7481,6 +7482,190 @@ Host Ports (`:8080` Airflow, `:5000` MLflow, `:9000` Model Server) ↔ Native Po
 ✔ transparent engineering gap analysis and 10-point hardening roadmap covering real Kubernetes KServe `InferenceService` migration, PostgreSQL/MinIO backends, seeded cross-validation gates, Prometheus/drift monitoring, canary rollouts, and reverse-proxy authentication
 
 Project 45 transforms a fragile, manual notebook workflow into a **reproducible, metric-gated, rootless-containerized MLOps lifecycle platform** ready for incremental migration to production Kubernetes and KServe environments.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
+
+---
+
+### 📌 Project 46: Cloud-Native Coffee Tracker (Zero-to-GitOps Learning Lab)
+
+🔗 [Project Details](https://github.com/NenadBalaneskovic/ExternalProjects/blob/11b05b747dae49617cd431a871a45af78cd801e4/PythonContainerizationProject/Project46_CoffeeTrackerApp/Project46.md)
+
+```plaintext
+46. "Cloud-Native Coffee Tracker (Zero-to-GitOps, Course 1) – Rootless Podman Containerization, Minikube Kubernetes, Crossplane-Provisioned PostgreSQL, Helm Packaging, ArgoCD GitOps Delivery, and Prometheus/Grafana Observability on Fedora Linux"
+```
+
+> ## **Executive Summary**
+>
+> ### **The Tool-Silo, Manual-Provisioning & Configuration-Drift Challenge**
+>
+> Engineers and platform teams who learn or prototype cloud-native delivery on a single workstation face recurring operational blind spots when every tool is practiced in isolation or deployed by hand:
+>
+> | **Pain Point** | **Impact** |
+> | --- | --- |
+> | Tool tutorials in isolation (Podman, Kubernetes, Helm, Crossplane, ArgoCD) | Integration boundaries stay unexplained: how a local image reaches a cluster without a paid registry, and how Crossplane, Helm, and ArgoCD divide responsibilities |
+> | Manual database provisioning and copy-pasted credentials | Passwords end up in configuration files or chat messages, and environments cannot be recreated reliably |
+> | Imperative `kubectl` / `helm` deployments | Configuration drift, weak audit trails, and deployments that cannot be reproduced from a repository |
+> | No application-level telemetry | A `Running` pod hides latency degradation, error rates, and business anomalies |
+> | Cloud-bill barriers and RAM-hungry stacks | The full enterprise-style stack cannot be practiced on a personal 8–12 GB notebook |
+>
+> These issues undermine:
+> * reproducible, version-controlled infrastructure and application delivery
+> * secure credential handling without hardcoded or Git-committed secrets
+> * auditable, self-healing deployments driven by a single source of truth
+> * unified visibility over infrastructure health and custom business metrics
+> * hands-on access to the complete stack at zero cloud cost
+>
+> ### **Solution Overview**
+>
+> **Project 46 delivers a zero-cost, five-phase Zero-to-GitOps platform** on a single Fedora notebook, built around the **Coffee Tracker**, a `FastAPI` + `PostgreSQL` service that logs, rates, and analyzes specialty coffee tastings:
+>
+> * **Twelve-Factor Application (`app/`)** with environment-driven configuration (`DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`), a database-readiness retry loop, Pydantic-validated REST endpoints, and Prometheus instrumentation at `/metrics`
+> * **Rootless Container Build (`app/Containerfile`)** on `python:3.11-slim-bookworm` with a non-root `UID 1001`, layer-cached dependency installation, exec-form `CMD`, and a registry-free hand-off into Minikube (`minikube image load`)
+> * **Crossplane Infrastructure as Code (`crossplane/`)** exposing a custom `CoffeeDatabase` API (XRD, Composition, resource request) that provisions PostgreSQL and delivers the credentials consumed by the application
+> * **Helm Packaging (`helm/coffee-tracker/`)** parameterizing replicas, image tag, probes, resource limits, security contexts, secret reference, and an optional `ServiceMonitor`
+> * **ArgoCD GitOps Delivery (`argocd/`)** with automated sync, `prune`, and `selfHeal`, demonstrated by a live `replicaCount: 1 → 3` scaling test driven only by `git push`
+> * **Laptop-Tuned Observability (`monitoring/`)** with a resource-limited `kube-prometheus-stack`, `ServiceMonitor` discovery, custom business metrics next to HTTP golden signals, and Grafana dashboards, complemented by terminal inspection with `K9s`
+>
+> The system unifies:
+>
+> | **Subsystem** | **Functionality** |
+> | --- | --- |
+> | Application Layer (`app/main.py`, `database.py`, `models.py`) | Serves `GET /`, `/healthz`, `/coffees`, `/coffees/stats`, `/metrics` and `POST /coffees`; validates ratings (`1–5`) and persists tastings in the `coffee_logs` table with SQL-level `CHECK` constraints |
+> | Container Build (`Containerfile`, `.containerignore`) | Builds a hardened non-root OCI image with `podman build` and loads it into Minikube's image cache |
+> | Infrastructure Layer (`crossplane/`) | Declares the `CoffeeDatabase` API and composes the PostgreSQL engine, database, role, and connection secret from one short manifest |
+> | Packaging Layer (`helm/coffee-tracker/`) | Renders `Deployment`, `Service`, and `ServiceMonitor` from `values.yaml`, wiring the database secret via `envFrom` |
+> | GitOps Layer (`argocd/app-coffee-tracker.yaml`) | Reconciles the Helm chart from GitHub and reverts manual drift automatically |
+> | Observability Layer (`argocd/app-monitoring.yaml`, `monitoring/`) | Deploys Prometheus and Grafana via ArgoCD and visualizes request rate, p95 latency, error ratio, and coffee tastings logged |
+> | Operations Layer (`K9s`, troubleshooting runbook, clean-up modes) | Provides live cluster inspection, a four-step diagnostic triage, memory-saving strategies, and pause or full-teardown procedures |
+>
+> ### **Business Impact**
+>
+> Project 46 enables platform engineers, DevOps practitioners, and learners to:
+> * **practice a complete enterprise-style stack locally** (Podman, Minikube, Crossplane, Helm, ArgoCD, Prometheus, Grafana) without paying for cloud infrastructure
+> * **replace manual database setup with a declarative, self-service API** whose result arrives as a Kubernetes `Secret`
+> * **move from imperative commands to Git-driven operations** with drift detection and automatic self-healing
+> * **observe infrastructure and application behavior through one pipeline**, from pod memory to coffee ratings per brew method
+> * **transfer the same architectural patterns** to larger platform-team environments
+>
+> ### **Consulting Relevance**
+>
+> Project 46 operationalizes:
+> * rootless container engineering on Fedora (SELinux, `cgroups v2`, user namespaces, non-root images)
+> * platform-engineering abstractions with Crossplane XRDs, Compositions, and resource requests
+> * pull-based GitOps delivery with ArgoCD instead of push-based pipelines
+> * metrics-first observability with RED signals, `ServiceMonitor` discovery, and PromQL dashboards
+> * resource-aware sizing and tuning of a multi-component stack on a single-node cluster
+>
+> Applicable to:
+> * platform-engineering and DevOps onboarding programs and workshops
+> * internal developer platform (IDP) prototypes
+> * cost-constrained or air-gapped Linux environments that need local Kubernetes practice
+> * technical portfolios and interview preparation for cloud-native roles
+>
+> ### **Compliance / ESG / Risk Management**
+>
+> Project 46 supports:
+> * **least-privilege execution** through rootless Podman, a non-root container user, `allowPrivilegeEscalation: false`, and dropped Linux capabilities
+> * **secret hygiene** by keeping credentials out of application code and Git and injecting them at runtime from Kubernetes `Secret` objects
+> * **auditability and change control** through Git history as the single source of truth, with ArgoCD flagging and reverting configuration drift
+> * **operational transparency** through health probes, Prometheus metrics, and dashboards
+> * **transparent risk documentation** of version-compatibility pitfalls found during review (see the observations below)
+>
+> The system ensures that application and infrastructure changes remain **declarative, reviewable, self-healing, and observable**, bridging single-notebook experimentation with platform-team practices.
+
+#### 📝 **Description**
+
+Project 46 simulates the role of a **Platform Engineering / DevOps Specialist** building a **zero-to-GitOps learning platform** on **Fedora Linux** with **rootless Podman**, **Minikube**, **Crossplane**, **Helm**, **ArgoCD**, **PostgreSQL**, **Prometheus**, **Grafana**, and **K9s**.
+
+The system integrates:
+
+* **Application & Container Layer (`app/`)** with a `FastAPI` service, `PostgreSQL` persistence, a hardened `Containerfile`, and a registry-free image hand-off to Minikube
+* **Infrastructure-as-Code Layer (`crossplane/`)** with a custom `CoffeeDatabase` API that provisions the database and publishes its connection secret
+* **Delivery Layer (`helm/coffee-tracker/`, `argocd/`)** with a parameterized Helm chart and automated, self-healing ArgoCD synchronization from GitHub
+* **Observability & Operations Layer (`monitoring/`, `K9s`)** with Prometheus metrics, Grafana dashboards, and a Fedora-specific troubleshooting runbook
+
+The course explains the stack through a restaurant analogy that maps each of the ten tools to exactly one responsibility, and an interactive Jupyter notebook guides the hands-on execution with verification checks between phases.
+
+#### ✔ **Core Components**
+
+##### **Module A — Cloud-Native Application & Rootless Containerization (`app/`)**
+
+* `main.py` exposes `GET /`, `GET /healthz`, `POST /coffees`, `GET /coffees`, `GET /coffees/stats`, and `GET /metrics`, with custom metrics (`coffee_logs_created_total`, `coffee_rating_score`) next to automatic HTTP metrics from `prometheus-fastapi-instrumentator`
+* `database.py` reads connection settings exclusively from environment variables and retries on startup while PostgreSQL boots, avoiding `CrashLoopBackOff` race conditions
+* `models.py` enforces strict Pydantic schemas (`rating` between `1` and `5`), complemented by a `CHECK` constraint and indexes on `coffee_logs`
+* `Containerfile` uses a fully qualified base image (`docker.io/library/python:3.11-slim-bookworm`), pinned requirements (`fastapi`, `uvicorn`, `psycopg2-binary`, `pydantic`, `prometheus-fastapi-instrumentator`, `prometheus-client`), a dedicated non-root user (`UID/GID 1001`), cache-friendly layer ordering, and exec-form `CMD` so `uvicorn` runs as PID 1 and handles `SIGTERM`
+* `podman build` followed by `minikube image load` provides the image to the cluster without an external registry
+
+##### **Module B — Crossplane Infrastructure as Code (`crossplane/`)**
+
+* A custom `CoffeeDatabase` API defined through a `CompositeResourceDefinition` (`storageSize`, image, credentials reference) and a `Composition` that renders the PostgreSQL workload from a single short manifest
+* **Course edition:** two-stage provisioning with `provider-helm` (PostgreSQL engine) and `provider-sql` (database, role, grants) plus a connection secret (`coffee-db-secret`) consumed by the application
+* **Revised notebook edition (`..._v2.ipynb`):** pinned Crossplane `v2` with a pipeline-mode Composition (`function-patch-and-transform`) that composes a PostgreSQL `StatefulSet` and `Service` as plain Kubernetes resources in a namespaced resource, an aggregated RBAC `ClusterRole`, and a randomly generated database password stored only as a Kubernetes `Secret`
+* Readiness is verified before the application deploys (`Ready` condition and a `psql` connectivity check)
+
+##### **Module C — Helm Packaging & GitOps Delivery (`helm/coffee-tracker/`, `argocd/`)**
+
+* Chart files `Chart.yaml`, `values.yaml`, `_helpers.tpl`, `deployment.yaml`, `service.yaml`, and `servicemonitor.yaml` form a parameterized release with `envFrom` secret wiring, `RollingUpdate` (`maxUnavailable: 0`), pod and container `securityContext`, resource limits, and `serviceMonitor.enabled` kept off until the Prometheus CRDs exist
+* `app-coffee-tracker.yaml` points ArgoCD at `helm/coffee-tracker` in the GitHub repository with `automated` sync, `prune`, and `selfHeal`
+* The live scaling test (`replicaCount: 1 → 3` via `git push`) and the drift experiment (manual `kubectl scale`, automatic revert) demonstrate the complete GitOps loop
+
+##### **Module D — Observability, Operations & Diagnostics (`argocd/app-monitoring.yaml`, `monitoring/`, `K9s`)**
+
+* A laptop-tuned `kube-prometheus-stack` (Alertmanager and node-exporter disabled, `retention: 2d`, `15s` scrape interval, explicit memory limits) deployed through ArgoCD with `ServerSideApply=true` for oversized CRDs
+* `serviceMonitorSelectorNilUsesHelmValues: false` makes Prometheus discover the application's `ServiceMonitor` regardless of Helm release labels
+* Grafana panels for request rate by handler, p95 latency, success ratio, and tastings logged; dashboards can be provisioned as labeled `ConfigMaps` through the Grafana sidecar
+* A diagnostic runbook covers `ImagePullBackOff`, `CrashLoopBackOff`, SELinux denials, inactive rootless Podman sockets, `inotify` limits, ArgoCD drift, RAM management, and pause or full-teardown clean-up
+
+#### ✔ **Technologies Used**
+
+| Domain | Technologies |
+| --- | --- |
+| Application & Data | Python `3.11`, FastAPI (`0.115.6`), Uvicorn (`0.34.0`), Pydantic (`2.10.4`), psycopg2-binary (`2.9.10`), PostgreSQL |
+| Containerization & Cluster | Rootless Podman (`Containerfile`, `.containerignore`), Minikube (Podman driver, `containerd` runtime), Kubernetes (`Deployments`, `Services`, `Secrets`, probes, `securityContext`) |
+| Infrastructure as Code & Packaging | Crossplane (XRD, Composition, `function-patch-and-transform`; course edition with `provider-helm` and `provider-sql`), Helm (`Chart.yaml`, `values.yaml`, templates) |
+| GitOps & Delivery | ArgoCD (`Application`, automated sync, `prune`, `selfHeal`, server-side apply), GitHub |
+| Observability | Prometheus (`prometheus-client`, `prometheus-fastapi-instrumentator`, `ServiceMonitor`), Grafana (PromQL, sidecar dashboards), `kube-prometheus-stack`, K9s |
+| Host & Automation | Fedora Linux (SELinux, `cgroups v2` with controller delegation, `systemd` user socket), Jupyter notebook with verification gates |
+
+#### 🧠 **Architecture Overview**
+
+##### ✔ Five-Phase Zero-to-GitOps Pipeline
+
+Python/FastAPI + PostgreSQL schema → rootless Podman image (`coffee-tracker:v1`) → `minikube image load` → Crossplane `CoffeeDatabase` (PostgreSQL + credentials secret) → Helm chart (`Deployment`, `Service`, `ServiceMonitor`) → ArgoCD sync from GitHub → Prometheus scraping and Grafana dashboards
+
+##### ✔ Four Control Loops and Namespace Topology
+
+Inner development loop (Podman → Minikube) | Infrastructure provisioning loop (Crossplane → PostgreSQL → Secret) | GitOps reconciliation loop (GitHub → ArgoCD → Helm) | Observability loop (FastAPI `/metrics` → Prometheus → Grafana)
+
+Namespaces: `argocd` (ArgoCD controllers) · `crossplane-system` (Crossplane core, functions, providers) · `default` (resource request, Helm release, PostgreSQL, application pods, secrets) · `monitoring` (Prometheus, Grafana)
+
+##### ✔ Dual-Mode Interaction & Verification Model
+
+* **Notebook-Guided Mode (Jupyter):** Idempotent cells generate the repository files and run the CLI commands, with explicit verification gates (tool and cgroup checks, image presence in Minikube, `CoffeeDatabase` readiness, GitHub content check before ArgoCD, `Synced/Healthy` state, metrics visible in the Prometheus API) that stop with a readable error instead of continuing silently
+* **Course & Terminal Mode (CLI + K9s):** Operators follow the chapter walkthrough manually and inspect pods, claims, secrets, and logs interactively through `K9s` and `kubectl`
+
+#### 📊 **Observations from Engineering Review & Validation**
+
+* installing Minikube on Fedora with `sudo rpm -Uvh minikube-latest.x86_64.rpm` fails with a missing-signature error because the upstream RPM is unsigned; installing it through `dnf install ./minikube-latest.x86_64.rpm` is the working path, and `kubectl` comes from the `kubernetes-client` package rather than a package named `kubectl`
+* a static review of the original notebook against current upstream documentation identified version-compatibility risks: rootless Minikube requires the `containerd` or `cri-o` runtime plus delegated `cgroups v2` controllers, current Crossplane releases removed the native `mode: Resources` Composition style, versioned Bitnami PostgreSQL images moved out of `docker.io/bitnami`, and current Argo CD manifests exceed the client-side apply annotation limit and need `--server-side`
+* the original repository-root detection created a nested `cloud-native-coffee-tracker/cloud-native-coffee-tracker/` directory, so the Helm chart ended up one level too deep for ArgoCD's `helm/coffee-tracker` path; the revised notebook uses the Git top-level and verifies the pushed files before ArgoCD is configured
+* a consistency audit between the course text, the application code, and the Helm values surfaced mismatches that would leave dashboards empty or probes failing (health-probe path `/health` vs. `/healthz`, port-forward target port, and metric names in the PromQL examples)
+* the revised notebook was validated with syntax checks (all code cells), generated-file checks (YAML, JSON, Python), and an end-to-end run of every code cell against stubbed `kubectl`/`helm`/`podman`/`minikube` commands, local fake HTTP endpoints, and a local bare Git repository; execution against a live Minikube cluster remains the next validation step
+
+#### 🚀 **Deployment & Consulting Value**
+
+✔ zero-cloud-cost, single-notebook platform combining rootless Podman, Minikube, Crossplane, Helm, ArgoCD, Prometheus, and Grafana
+
+✔ declarative database provisioning with credentials delivered as Kubernetes secrets instead of copied passwords
+
+✔ GitOps delivery with automated sync, pruning, and self-healing, demonstrated by a `git push`-driven scale-out
+
+✔ one observability pipeline for infrastructure health and custom business metrics, sized for an 8–12 GB Fedora laptop
+
+✔ transparent compatibility audit, verification gates, and a Fedora-specific troubleshooting runbook that make the lab reproducible and teachable
+
+✔ clear learning path toward Course 2 (microservices, umbrella charts, Ingress, MinIO), Course 3 (internal developer platform with RBAC and a full-stack Crossplane abstraction), and Course 4 (scheduled data-lakehouse ingestion with PostgreSQL and MinIO)
+
+Project 46 turns isolated cloud-native tool knowledge into a **reproducible, self-healing, observable Zero-to-GitOps platform** that runs on a single Fedora notebook and prepares learners for platform-engineering work in larger environments.[[<<]](https://github.com/NenadBalaneskovic/ExternalProjects/wiki/ML-AI-External-Projects#table-of-contents)
 
 ---
 
